@@ -1,8 +1,15 @@
+html, body {
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+}
+
 body {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 90vh;
+    height: 100vh;
+    width: 100vw;
     background: linear-gradient(135deg, #d9f0ff 0%, #bfe6ff 50%, #e6f7ff 100%);
 }
 
