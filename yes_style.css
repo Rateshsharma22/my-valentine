@@ -1,0 +1,42 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #ffd6ea 0%, #ffb3d9 60%, #ffc9e6 100%);
+}
+
+.header_text {
+    font-family: 'Nunito';
+    font-size: 46px;
+    font-weight: 800;
+    color: #7a0f4a;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+
+.gif_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    padding: 0;
+}
+
+.gif_container img {
+    width: 360px;
+    max-width: 85%;
+    height: auto;
+    background: transparent;
+    border-radius: 0;
+    box-shadow: none;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Match button color on yes page to pink theme */
+.btn {
+    background-color: #ff86c9;
+    color: #ffffff;
+}
