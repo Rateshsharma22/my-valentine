@@ -8,11 +8,16 @@ body {
 
 /* Buttons: start centered under the GIF. When the No button is moved,
    JS will set its position to absolute, which is handled at runtime. */
-#noButton,
 #yesButton {
     position: static;
     margin: 0;
     transition: 0.25s ease;
+}
+
+#noButton {
+    margin: 0;
+    transition: 0.25s ease;
+    z-index: 1000;
 }
 
 .header_text {
